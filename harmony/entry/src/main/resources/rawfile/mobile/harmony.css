@@ -1,0 +1,151 @@
+html,
+body,
+.screen {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  border-radius: 0;
+  background: #fafafa;
+}
+body {
+  display: block;
+  min-height: 0;
+  overflow: hidden;
+  font-family: system-ui, sans-serif;
+}
+main {
+  align-self: center;
+  max-width: 430px;
+  margin: 0;
+  padding-bottom: 88px;
+  overscroll-behavior-y: contain;
+}
+.native-tabs #nav {
+  display: none;
+}
+.native-tabs .route-actions > button {
+  visibility: hidden;
+}
+.native-tabs .detail-top > button {
+  visibility: hidden;
+}
+#subPage > .detail-top {
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  background: #fafafa;
+}
+#fluid {
+  aspect-ratio: 1.25;
+  max-height: 312px;
+  object-fit: contain;
+}
+#connect {
+  min-height: 44px;
+}
+#p0:not([data-phase="idle"]) #connect {
+  background: #ebebef;
+  color: #242429;
+}
+#p0[data-phase="starting"] #status {
+  color: #5445a5;
+}
+#p0[data-phase="verifying"] #status {
+  color: #176682;
+}
+#p0[data-phase="verified"] #status {
+  color: #3459df;
+}
+#p0[data-phase="unverified"] #status {
+  color: #82510c;
+}
+#p0[data-phase="stopping"] #status {
+  color: #615884;
+}
+#p0[data-phase="stopFailed"] :is(#status, #loc) {
+  color: #9d4331;
+}
+.check-connection {
+  display: block;
+  margin: 6px auto -24px;
+  min-height: 32px;
+  color: #82510c;
+}
+.check-connection[hidden] {
+  display: none;
+}
+#p0[data-phase="failed"] :is(#status, #loc, #connect) {
+  color: #a5223a;
+}
+#p0[data-phase="failed"] #connect {
+  background: #f9e5e9;
+}
+#mode,
+.route-actions button {
+  min-width: 40px;
+  min-height: 40px;
+}
+dialog {
+  width: min(430px, 100%);
+}
+button,
+input,
+select,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+.searchable[hidden] {
+  display: none;
+}
+.node-select {
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+  min-height: 44px;
+}
+.node-select strong,
+.app-rule > span,
+.manage-row > button:first-child {
+  overflow-wrap: anywhere;
+}
+.node-row .delay,
+.app-rule > button,
+.order-controls > button {
+  flex: none;
+  min-height: 44px;
+  color: #3459df;
+}
+.node-row .delay {
+  padding: 0 4px 0 12px;
+}
+.node-group-title {
+  justify-content: space-between;
+}
+.node-group-title > button {
+  min-height: 40px;
+  color: #3459df;
+}
+.manage-row > button:first-child {
+  flex: 1;
+  min-height: 44px;
+  text-align: left;
+}
+.manage-row .order-controls {
+  flex: none;
+}
+.app-rule {
+  text-align: left;
+  gap: 12px;
+}
+.app-rule small {
+  display: block;
+  margin-top: 4px;
+}
+.draft-field input {
+  box-sizing: border-box;
+}
+#importUrl {
+  max-height: min(42vh, 260px);
+  overflow: auto;
+}

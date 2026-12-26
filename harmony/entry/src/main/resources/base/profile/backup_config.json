@@ -1,0 +1,7 @@
+{
+  "allowToBackupRestore": true,
+  "excludes": [
+    "data/storage/el2/base/files/velavpn/",
+    "data/storage/el2/base/haps/entry/files/velavpn/"
+  ]
+}

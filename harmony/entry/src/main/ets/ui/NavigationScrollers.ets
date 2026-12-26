@@ -1,0 +1,27 @@
+export const homeScroller: Scroller = new Scroller();
+export const routesScroller: Scroller = new Scroller();
+export const connectionsScroller: Scroller = new Scroller();
+export const settingsScroller: Scroller = new Scroller();
+export const subscriptionsScroller: Scroller = new Scroller();
+export const themeScroller: Scroller = new Scroller();
+
+export const importScroller: Scroller = new Scroller();
+export const previewScroller: Scroller = new Scroller();
+export const manageScroller: Scroller = new Scroller();
+export const orderScroller: Scroller = new Scroller();
+export const profileScroller: Scroller = new Scroller();
+export const profileSourceScroller: Scroller = new Scroller();
+export const nodesScroller: Scroller = new Scroller();
+export const groupsScroller: Scroller = new Scroller();
+export const tunScroller: Scroller = new Scroller();
+export const dnsScroller: Scroller = new Scroller();
+export const coreToolsScroller: Scroller = new Scroller();
+export const appsScroller: Scroller = new Scroller();
+export const diagnosticsScroller: Scroller = new Scroller();
+export const logsScroller: Scroller = new Scroller();
+export const usageScroller: Scroller = new Scroller();
+export const activeConnectionsScroller: Scroller = new Scroller();
+export const flowScroller: Scroller = new Scroller();
+export const aboutScroller: Scroller = new Scroller();
+export const backupScroller: Scroller = new Scroller();
+export const webDavScroller: Scroller = new Scroller();

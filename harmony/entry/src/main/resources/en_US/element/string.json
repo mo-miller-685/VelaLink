@@ -1,0 +1,1688 @@
+{
+  "string": [
+    {
+      "name": "exit_ip_title",
+      "value": "Exit IP"
+    },
+    {
+      "name": "exit_ip_check",
+      "value": "Check"
+    },
+    {
+      "name": "exit_ip_refresh",
+      "value": "Check again"
+    },
+    {
+      "name": "exit_ip_loading",
+      "value": "Checking"
+    },
+    {
+      "name": "exit_ip_type",
+      "value": "Network type"
+    },
+    {
+      "name": "exit_ip_risk",
+      "value": "Third-party risk score"
+    },
+    {
+      "name": "exit_ip_unknown",
+      "value": "Unknown"
+    },
+    {
+      "name": "exit_ip_no_evidence",
+      "value": "No evidence"
+    },
+    {
+      "name": "exit_ip_stale_evidence",
+      "value": "Evidence expired"
+    },
+    {
+      "name": "exit_ip_datacenter",
+      "value": "Datacenter"
+    },
+    {
+      "name": "exit_ip_residential",
+      "value": "Residential broadband"
+    },
+    {
+      "name": "exit_ip_mobile",
+      "value": "Mobile network"
+    },
+    {
+      "name": "exit_ip_enterprise",
+      "value": "Enterprise gateway"
+    },
+    {
+      "name": "exit_ip_proxy",
+      "value": "Proxy"
+    },
+    {
+      "name": "exit_ip_dialup",
+      "value": "Dial-up pool"
+    },
+    {
+      "name": "exit_ip_cloud",
+      "value": "Cloud service"
+    },
+    {
+      "name": "exit_ip_cloud_phone",
+      "value": "Cloud phone"
+    },
+    {
+      "name": "exit_ip_hijacked",
+      "value": "Hijacked proxy"
+    },
+    {
+      "name": "exit_ip_checked_at",
+      "value": "Checked at %s · IPQuery / IP99"
+    },
+    {
+      "name": "exit_ip_description",
+      "value": "During a check, IPQuery identifies the public IP address of the request. The app sends that address to IP99 for a network-type and risk lookup. Results are for diagnostics only."
+    },
+    {
+      "name": "exit_ip_error",
+      "value": "The lookup service is unavailable. Try again later."
+    },
+    {
+      "name": "data_recent_peak",
+      "value": "Sample peak"
+    },
+    {
+      "name": "config_card_refreshed",
+      "value": "Updated %s"
+    },
+    {
+      "name": "config_card_quota_unavailable",
+      "value": "Usage unavailable"
+    },
+    {
+      "name": "config_card_total_quota",
+      "value": "Total %s"
+    },
+    {
+      "name": "config_card_used_quota",
+      "value": "%s used"
+    },
+    {
+      "name": "config_card_valid_until",
+      "value": "Expires %s"
+    },
+    {
+      "name": "config_card_quota_percent",
+      "value": "%s%% of subscription data used"
+    },
+    {
+      "name": "subscription_interval",
+      "value": "Update interval"
+    },
+    {
+      "name": "subscription_last_update",
+      "value": "Last updated"
+    },
+    {
+      "name": "appearance_empty_motion",
+      "value": "Animate empty states"
+    },
+    {
+      "name": "diagnostics_connectivity",
+      "value": "Connectivity"
+    },
+    {
+      "name": "diagnostics_network",
+      "value": "Current network"
+    },
+    {
+      "name": "diagnostics_forwarding",
+      "value": "App forwarding"
+    },
+    {
+      "name": "diagnostics_testing",
+      "value": "Checking app forwarding…"
+    },
+    {
+      "name": "diagnostics_dns_mode",
+      "value": "DNS mode"
+    },
+    {
+      "name": "diagnostics_dns_profile",
+      "value": "Use profile settings"
+    },
+    {
+      "name": "diagnostics_address_tests",
+      "value": "Address checks"
+    },
+    {
+      "name": "connections_empty_title",
+      "value": "No active connections"
+    },
+    {
+      "name": "connections_empty_detail",
+      "value": "Active connections passing through VelaLink appear here."
+    },
+    {
+      "name": "connections_no_match",
+      "value": "No matching connections"
+    },
+    {
+      "name": "connections_no_match_detail",
+      "value": "Change the search or clear filters to see other active connections."
+    },
+    {
+      "name": "action_clear_filters",
+      "value": "Clear filters"
+    },
+    {
+      "name": "connection_path_section",
+      "value": "Connection path"
+    },
+    {
+      "name": "connection_transfer_section",
+      "value": "Transfer details"
+    },
+    {
+      "name": "logs_loading",
+      "value": "Loading logs"
+    },
+    {
+      "name": "logs_load_failed",
+      "value": "Could not load runtime logs"
+    },
+    {
+      "name": "nodes_no_match",
+      "value": "No matching nodes"
+    },
+    {
+      "name": "nodes_no_groups_match",
+      "value": "No matching group members"
+    },
+    {
+      "name": "usage_live",
+      "value": "Live"
+    },
+    {
+      "name": "usage_today",
+      "value": "Today"
+    },
+    {
+      "name": "usage_live_rate",
+      "value": "Current rates"
+    },
+    {
+      "name": "usage_total",
+      "value": "Total usage"
+    },
+    {
+      "name": "usage_scope",
+      "value": "Traffic passing through VelaLink"
+    },
+    {
+      "name": "usage_chart",
+      "value": "Chart"
+    },
+    {
+      "name": "usage_table",
+      "value": "Details"
+    },
+    {
+      "name": "usage_period",
+      "value": "Time period"
+    },
+    {
+      "name": "usage_live_note",
+      "value": "Cumulative traffic for the current session"
+    },
+    {
+      "name": "usage_empty_title",
+      "value": "No data for this period"
+    },
+    {
+      "name": "usage_empty_detail",
+      "value": "VelaLink records tunnel traffic after a connection is established."
+    },
+    {
+      "name": "nodes_view_mode",
+      "value": "Node view"
+    },
+    {
+      "name": "nodes_select_for_details",
+      "value": "Select a node to view its details"
+    },
+    {
+      "name": "settings_update_on_start",
+      "value": "Update subscriptions on launch"
+    },
+    {
+      "name": "settings_auto_update_note",
+      "value": "Updates are checked in the foreground. The active subscription is checked after disconnecting. Turning off automatic updates disables both scheduled checks and checks at startup."
+    },
+    {
+      "name": "nodes_probe_incomplete",
+      "value": "Node tests did not pass"
+    },
+    {
+      "name": "nodes_view_tabs",
+      "value": "Tabs"
+    },
+    {
+      "name": "nodes_view_list",
+      "value": "List"
+    },
+    {
+      "name": "nodes_view_groups",
+      "value": "Proxy groups"
+    },
+    {
+      "name": "nodes_detail",
+      "value": "Node details"
+    },
+    {
+      "name": "nodes_close_detail",
+      "value": "Close node details"
+    },
+    {
+      "name": "nodes_delay",
+      "value": "Latency"
+    },
+    {
+      "name": "nodes_selected",
+      "value": "Selected node"
+    },
+    {
+      "name": "nodes_use",
+      "value": "Use this node"
+    },
+    {
+      "name": "nodes_retest",
+      "value": "Retest"
+    },
+    {
+      "name": "module_desc",
+      "value": "VelaLink client"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "VelaLink client"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "VelaLink"
+    },
+    {
+      "name": "tab_home",
+      "value": "Home"
+    },
+    {
+      "name": "tab_routes",
+      "value": "Routes"
+    },
+    {
+      "name": "tab_connections",
+      "value": "Connections"
+    },
+    {
+      "name": "tab_settings",
+      "value": "Settings"
+    },
+    {
+      "name": "title_import",
+      "value": "Import profile"
+    },
+    {
+      "name": "title_preview",
+      "value": "Profile preview"
+    },
+    {
+      "name": "title_manage",
+      "value": "Manage profiles"
+    },
+    {
+      "name": "title_order",
+      "value": "Profile order"
+    },
+    {
+      "name": "title_profile",
+      "value": "Profile details"
+    },
+    {
+      "name": "title_source",
+      "value": "Profile source"
+    },
+    {
+      "name": "title_nodes",
+      "value": "Search nodes"
+    },
+    {
+      "name": "title_node_select",
+      "value": "Select a node"
+    },
+    {
+      "name": "title_groups",
+      "value": "Proxy groups"
+    },
+    {
+      "name": "title_core_tools",
+      "value": "Core tools"
+    },
+    {
+      "name": "title_apps",
+      "value": "App routing"
+    },
+    {
+      "name": "title_diagnostics",
+      "value": "Diagnostics"
+    },
+    {
+      "name": "title_logs",
+      "value": "Logs"
+    },
+    {
+      "name": "title_usage",
+      "value": "Usage"
+    },
+    {
+      "name": "title_active_connections",
+      "value": "Active connections"
+    },
+    {
+      "name": "title_connection_details",
+      "value": "Connection details"
+    },
+    {
+      "name": "title_backup",
+      "value": "Backup and restore"
+    },
+    {
+      "name": "title_theme",
+      "value": "Appearance & language"
+    },
+    {
+      "name": "title_about",
+      "value": "About VelaLink"
+    },
+    {
+      "name": "mode_proxy",
+      "value": "Proxy mode"
+    },
+    {
+      "name": "mode_ipv6",
+      "value": "IPv6 split routing"
+    },
+    {
+      "name": "action_import_backup",
+      "value": "Add backup profile"
+    },
+    {
+      "name": "action_probe_nodes",
+      "value": "Test node latency"
+    },
+    {
+      "name": "action_verify_again",
+      "value": "Verify again"
+    },
+    {
+      "name": "action_connect",
+      "value": "Connect"
+    },
+    {
+      "name": "action_disconnect",
+      "value": "Disconnect"
+    },
+    {
+      "name": "action_retry",
+      "value": "Retry connection"
+    },
+    {
+      "name": "action_cancel_connection",
+      "value": "Cancel connection"
+    },
+    {
+      "name": "action_stop_vpn",
+      "value": "Stop VPN"
+    },
+    {
+      "name": "action_retry_stop",
+      "value": "Retry stopping"
+    },
+    {
+      "name": "status_stopping",
+      "value": "Disconnecting"
+    },
+    {
+      "name": "status_idle",
+      "value": "Disconnected"
+    },
+    {
+      "name": "status_connecting",
+      "value": "Connecting"
+    },
+    {
+      "name": "status_connected",
+      "value": "Connected"
+    },
+    {
+      "name": "status_failed",
+      "value": "Connection failed"
+    },
+    {
+      "name": "status_verifying",
+      "value": "Verifying"
+    },
+    {
+      "name": "status_unverified",
+      "value": "Tunnel started"
+    },
+    {
+      "name": "status_unselected",
+      "value": "None selected"
+    },
+    {
+      "name": "status_active",
+      "value": "Active"
+    },
+    {
+      "name": "status_backup",
+      "value": "Backup profile"
+    },
+    {
+      "name": "config_current",
+      "value": "Current profile"
+    },
+    {
+      "name": "config_current_node",
+      "value": "Current node"
+    },
+    {
+      "name": "config_name",
+      "value": "Profile name"
+    },
+    {
+      "name": "config_source",
+      "value": "Source"
+    },
+    {
+      "name": "config_nodes",
+      "value": "Nodes"
+    },
+    {
+      "name": "config_reference_latency",
+      "value": "Estimated latency"
+    },
+    {
+      "name": "config_no_profiles",
+      "value": "No profiles yet."
+    },
+    {
+      "name": "config_missing",
+      "value": "The profile is unavailable or was removed."
+    },
+    {
+      "name": "config_add_to_show_nodes",
+      "value": "Import a profile to see its nodes and latency."
+    },
+    {
+      "name": "config_import_hint",
+      "value": "Import a subscription, a profile file, or a vela:// link."
+    },
+    {
+      "name": "config_import_input",
+      "value": "Enter a subscription URL, or paste a vela:// link, JSON, Clash YAML, a share link, or a base64 profile."
+    },
+    {
+      "name": "config_read_shared_file",
+      "value": "Read shared profile"
+    },
+    {
+      "name": "config_subscription",
+      "value": "Subscription URL"
+    },
+    {
+      "name": "config_read",
+      "value": "Read profile"
+    },
+    {
+      "name": "config_local_file",
+      "value": "Local profile file"
+    },
+    {
+      "name": "config_none_pending",
+      "value": "No profile to add."
+    },
+    {
+      "name": "config_add",
+      "value": "Add profile"
+    },
+    {
+      "name": "config_preview_nodes",
+      "value": "Preview nodes"
+    },
+    {
+      "name": "config_skipped",
+      "value": "Skipped"
+    },
+    {
+      "name": "config_scan_qr",
+      "value": "Scan QR code"
+    },
+    {
+      "name": "config_share",
+      "value": "Share profile"
+    },
+    {
+      "name": "config_share_qr",
+      "value": "QR code"
+    },
+    {
+      "name": "config_share_qr_label",
+      "value": "Profile QR code"
+    },
+    {
+      "name": "config_share_qr_hint",
+      "value": "Scan with VelaLink on another device to import."
+    },
+    {
+      "name": "config_share_file",
+      "value": "Profile file"
+    },
+    {
+      "name": "config_more_actions",
+      "value": "More profile actions"
+    },
+    {
+      "name": "config_name_hint",
+      "value": "Enter a profile name"
+    },
+    {
+      "name": "data_download_speed",
+      "value": "Download rate"
+    },
+    {
+      "name": "data_upload_speed",
+      "value": "Upload rate"
+    },
+    {
+      "name": "data_download",
+      "value": "Download"
+    },
+    {
+      "name": "data_upload",
+      "value": "Upload"
+    },
+    {
+      "name": "data_session",
+      "value": "This session"
+    },
+    {
+      "name": "data_session_traffic",
+      "value": "Session traffic"
+    },
+    {
+      "name": "data_traffic",
+      "value": "Traffic"
+    },
+    {
+      "name": "data_recent_24_seconds",
+      "value": "Last 24 seconds"
+    },
+    {
+      "name": "data_traffic_empty",
+      "value": "Connect to view live traffic."
+    },
+    {
+      "name": "conn_usage_group",
+      "value": "Connections and usage"
+    },
+    {
+      "name": "conn_network_group",
+      "value": "Network and apps"
+    },
+    {
+      "name": "conn_search",
+      "value": "Search domains or addresses"
+    },
+    {
+      "name": "conn_none",
+      "value": "No matching active connections."
+    },
+    {
+      "name": "conn_list_limit",
+      "value": "Up to 200 connections are shown."
+    },
+    {
+      "name": "conn_select",
+      "value": "Select an active connection to see its details."
+    },
+    {
+      "name": "conn_ended",
+      "value": "This connection has ended or is no longer listed."
+    },
+    {
+      "name": "conn_close_all",
+      "value": "Close all connections"
+    },
+    {
+      "name": "conn_close",
+      "value": "Close connection"
+    },
+    {
+      "name": "conn_host",
+      "value": "Destination domain"
+    },
+    {
+      "name": "conn_address",
+      "value": "Destination address"
+    },
+    {
+      "name": "conn_protocol",
+      "value": "Protocol"
+    },
+    {
+      "name": "conn_route",
+      "value": "Route"
+    },
+    {
+      "name": "conn_start_time",
+      "value": "Start time"
+    },
+    {
+      "name": "conn_transfer",
+      "value": "Downloaded / uploaded"
+    },
+    {
+      "name": "app_network_core",
+      "value": "Network engine"
+    },
+    {
+      "name": "app_share_diagnostics",
+      "value": "Share diagnostics"
+    },
+    {
+      "name": "action_remove",
+      "value": "Remove"
+    },
+    {
+      "name": "action_move_up",
+      "value": "Move up"
+    },
+    {
+      "name": "action_move_down",
+      "value": "Move down"
+    },
+    {
+      "name": "action_clear",
+      "value": "Clear"
+    },
+    {
+      "name": "action_share",
+      "value": "Share"
+    },
+    {
+      "name": "action_back",
+      "value": "Back"
+    },
+    {
+      "name": "action_cancel",
+      "value": "Cancel"
+    },
+    {
+      "name": "action_previous",
+      "value": "Previous page"
+    },
+    {
+      "name": "action_next",
+      "value": "Next page"
+    },
+    {
+      "name": "action_refresh",
+      "value": "Refresh list"
+    },
+    {
+      "name": "action_update",
+      "value": "Update"
+    },
+    {
+      "name": "action_search",
+      "value": "Search"
+    },
+    {
+      "name": "action_health_check",
+      "value": "Health check"
+    },
+    {
+      "name": "settings_select",
+      "value": "Select a setting"
+    },
+    {
+      "name": "settings_network_group",
+      "value": "Connection and routing"
+    },
+    {
+      "name": "settings_profiles_group",
+      "value": "Profiles and data"
+    },
+    {
+      "name": "settings_diagnostics_group",
+      "value": "Diagnostics and tools"
+    },
+    {
+      "name": "settings_app_group",
+      "value": "App"
+    },
+    {
+      "name": "settings_advanced_network",
+      "value": "Advanced networking"
+    },
+    {
+      "name": "settings_advanced_network_details",
+      "value": "DNS, TUN and local proxy"
+    },
+    {
+      "name": "settings_tun",
+      "value": "TUN and local proxy"
+    },
+    {
+      "name": "settings_auto_update",
+      "value": "Auto-update subscriptions"
+    },
+    {
+      "name": "settings_exit",
+      "value": "Quit app"
+    },
+    {
+      "name": "settings_resize_list",
+      "value": "Resize the settings list"
+    },
+    {
+      "name": "theme_system",
+      "value": "System default"
+    },
+    {
+      "name": "theme_light",
+      "value": "Light"
+    },
+    {
+      "name": "theme_dark",
+      "value": "Dark"
+    },
+    {
+      "name": "settings_off",
+      "value": "Off"
+    },
+    {
+      "name": "settings_hours_6",
+      "value": "6 hours"
+    },
+    {
+      "name": "settings_hours_12",
+      "value": "12 hours"
+    },
+    {
+      "name": "settings_hours_24",
+      "value": "24 hours"
+    },
+    {
+      "name": "policy_rule",
+      "value": "Rules"
+    },
+    {
+      "name": "policy_global",
+      "value": "Global"
+    },
+    {
+      "name": "policy_direct",
+      "value": "Direct"
+    },
+    {
+      "name": "logs_empty",
+      "value": "No logs yet. Connect the VPN to see engine logs here."
+    },
+    {
+      "name": "network_scope",
+      "value": "Traffic scope"
+    },
+    {
+      "name": "network_access",
+      "value": "Connection method"
+    },
+    {
+      "name": "network_stack",
+      "value": "Protocol stack"
+    },
+    {
+      "name": "network_mtu_save",
+      "value": "Save MTU"
+    },
+    {
+      "name": "network_next_session",
+      "value": "Applies on the next connection."
+    },
+    {
+      "name": "network_local_proxy",
+      "value": "Local proxy"
+    },
+    {
+      "name": "network_port_save",
+      "value": "Save port"
+    },
+    {
+      "name": "network_mixed_port_hint",
+      "value": "HTTP and SOCKS5 share a port on 127.0.0.1. Enter 0 to disable it."
+    },
+    {
+      "name": "network_default_policy",
+      "value": "Default policy"
+    },
+    {
+      "name": "network_package_name",
+      "value": "Package name"
+    },
+    {
+      "name": "network_app_policy",
+      "value": "App policy"
+    },
+    {
+      "name": "network_save_app_rule",
+      "value": "Save app rule"
+    },
+    {
+      "name": "network_vpn_status",
+      "value": "VPN status"
+    },
+    {
+      "name": "network_verification_method",
+      "value": "Verification method"
+    },
+    {
+      "name": "network_native_ipv6",
+      "value": "Native IPv6"
+    },
+    {
+      "name": "network_outbound_verification",
+      "value": "Outbound verification"
+    },
+    {
+      "name": "network_test_vpn",
+      "value": "Test VPN forwarding"
+    },
+    {
+      "name": "network_test_native_ipv6",
+      "value": "Test native IPv6"
+    },
+    {
+      "name": "network_server_ipv4",
+      "value": "Node IPv4 egress"
+    },
+    {
+      "name": "network_server_ipv6",
+      "value": "Node IPv6 egress"
+    },
+    {
+      "name": "network_server_ipv6_entry",
+      "value": "Node IPv6 ingress"
+    },
+    {
+      "name": "network_recent_31_days",
+      "value": "Last 31 days"
+    },
+    {
+      "name": "network_usage_empty",
+      "value": "Connect to start tracking usage."
+    },
+    {
+      "name": "dns_query_cache",
+      "value": "DNS lookup and cache"
+    },
+    {
+      "name": "dns_mode",
+      "value": "DNS mode"
+    },
+    {
+      "name": "dns_use_profile",
+      "value": "Use profile network settings"
+    },
+    {
+      "name": "dns_use_profile_hint",
+      "value": "Proxy mode uses DNS, Hosts, NTP, and sniffing settings from the YAML profile when available."
+    },
+    {
+      "name": "dns_servers",
+      "value": "DNS servers (comma-separated, blank uses default DoH)"
+    },
+    {
+      "name": "dns_fallback",
+      "value": "Fallback DNS (optional)"
+    },
+    {
+      "name": "dns_fake_ip_filter",
+      "value": "Fake-IP filter (optional, comma-separated)"
+    },
+    {
+      "name": "dns_domain_servers",
+      "value": "Per-domain DNS"
+    },
+    {
+      "name": "dns_domain_servers_hint",
+      "value": "Enter one domain = server pair per line. Prefix a domain with +. to match subdomains."
+    },
+    {
+      "name": "dns_sniffing",
+      "value": "Domain sniffing"
+    },
+    {
+      "name": "dns_sniffing_hint",
+      "value": "Recover the destination domain from TLS, HTTP, or QUIC traffic."
+    },
+    {
+      "name": "dns_save",
+      "value": "Save DNS settings"
+    },
+    {
+      "name": "dns_enter_domain",
+      "value": "Enter a domain"
+    },
+    {
+      "name": "dns_lookup",
+      "value": "DNS lookup"
+    },
+    {
+      "name": "dns_clear_cache",
+      "value": "Clear DNS cache"
+    },
+    {
+      "name": "dns_empty_answer",
+      "value": "No records were returned for this type."
+    },
+    {
+      "name": "core_search_rules",
+      "value": "Search rule types, matches or outbounds"
+    },
+    {
+      "name": "core_empty_rules",
+      "value": "No matching active rules."
+    },
+    {
+      "name": "core_empty_providers",
+      "value": "No providers loaded in this session."
+    },
+    {
+      "name": "core_connect_hint",
+      "value": "Connect the VPN to inspect active rules, update providers, or query DNS."
+    },
+    {
+      "name": "backup_local",
+      "value": "Local backup"
+    },
+    {
+      "name": "backup_local_hint",
+      "value": "Back up profiles, subscription URLs, and rule overrides for both modes. Restoring adds them to the existing library."
+    },
+    {
+      "name": "backup_export",
+      "value": "Export backup"
+    },
+    {
+      "name": "backup_restore",
+      "value": "Restore from backup"
+    },
+    {
+      "name": "backup_username",
+      "value": "Username (optional)"
+    },
+    {
+      "name": "backup_password",
+      "value": "Password (optional)"
+    },
+    {
+      "name": "backup_write",
+      "value": "Upload backup"
+    },
+    {
+      "name": "backup_download",
+      "value": "Download and restore"
+    },
+    {
+      "name": "nodes_missing_config",
+      "value": "Import a profile to view nodes."
+    },
+    {
+      "name": "nodes_auto_test",
+      "value": "Automatic latency tests"
+    },
+    {
+      "name": "groups_missing_config",
+      "value": "Import a profile to view proxy groups."
+    },
+    {
+      "name": "groups_name",
+      "value": "Group name"
+    },
+    {
+      "name": "rules_add",
+      "value": "Add rule"
+    },
+    {
+      "name": "rules_insert",
+      "value": "Insert rule"
+    },
+    {
+      "name": "rules_payload",
+      "value": "Domain, network, port or provider"
+    },
+    {
+      "name": "config_qr_file_fallback",
+      "value": "The content exceeds the capacity of one QR code. Sharing the profile file."
+    },
+    {
+      "name": "config_scan_import",
+      "value": "Scan to import"
+    },
+    {
+      "name": "status_stop_failed",
+      "value": "Could not stop VPN"
+    },
+    {
+      "name": "status_preflight",
+      "value": "Testing latency before connecting"
+    },
+    {
+      "name": "status_starting_note",
+      "value": "Starting the system tunnel"
+    },
+    {
+      "name": "status_verifying_note",
+      "value": "The tunnel is up. Checking the current route."
+    },
+    {
+      "name": "status_unverified_note",
+      "value": "The HTTPS check failed. You can verify again."
+    },
+    {
+      "name": "status_stopping_note",
+      "value": "Stopping the system VPN"
+    },
+    {
+      "name": "home_choose_profile",
+      "value": "Import a profile first"
+    },
+    {
+      "name": "home_direct_vpn",
+      "value": "System VPN · Direct connection"
+    },
+    {
+      "name": "routes_select_profile",
+      "value": "Select a profile to see its details"
+    },
+    {
+      "name": "connections_select_section",
+      "value": "Select a connection item to see its details"
+    },
+    {
+      "name": "app_profile_source_subscription",
+      "value": "Subscription"
+    },
+    {
+      "name": "app_profile_source_local",
+      "value": "Local"
+    },
+    {
+      "name": "config_qr_bad_content",
+      "value": "The QR code is empty or too long."
+    },
+    {
+      "name": "config_qr_generation_failed",
+      "value": "Could not generate a QR code. Try again or share the profile file."
+    },
+    {
+      "name": "config_qr_legacy",
+      "value": "This QR code is part of an older share. Ask the sender to share the subscription link or profile file."
+    },
+    {
+      "name": "data_recent_7_days",
+      "value": "Last 7 days"
+    },
+    {
+      "name": "search_groups_or_nodes",
+      "value": "Search groups or nodes"
+    },
+    {
+      "name": "search_nodes",
+      "value": "Search nodes"
+    },
+    {
+      "name": "scope_all",
+      "value": "All"
+    },
+    {
+      "name": "scope_previous",
+      "value": "Show earlier categories"
+    },
+    {
+      "name": "scope_next",
+      "value": "Show more categories"
+    },
+    {
+      "name": "appearance_color_mode",
+      "value": "Color scheme"
+    },
+    {
+      "name": "appearance_interface_mode",
+      "value": "Interface mode"
+    },
+    {
+      "name": "appearance_simple",
+      "value": "Simple"
+    },
+    {
+      "name": "appearance_professional",
+      "value": "Professional"
+    },
+    {
+      "name": "appearance_mode_help",
+      "value": "Simple mode shows connections, subscriptions, backups, and basic diagnostics. Professional mode adds DNS, TUN, core tools, and logs. Both use the same connection settings."
+    },
+    {
+      "name": "settings_language",
+      "value": "App language"
+    },
+    {
+      "name": "settings_follow_system",
+      "value": "Use device language"
+    },
+    {
+      "name": "settings_language_error",
+      "value": "Could not switch the app language. Try again."
+    },
+    {
+      "name": "settings_theme_error",
+      "value": "Could not save the theme. Try again."
+    },
+    {
+      "name": "about_app_version",
+      "value": "App version"
+    },
+    {
+      "name": "about_core_help",
+      "value": "mihomo is the networking core that handles proxies, routing rules, and DNS."
+    },
+    {
+      "name": "about_diagnostics",
+      "value": "VelaLink diagnostics summary"
+    },
+    {
+      "name": "about_transfer",
+      "value": "Session traffic"
+    },
+    {
+      "name": "core_runtime_rules",
+      "value": "Rules"
+    },
+    {
+      "name": "core_runtime_providers",
+      "value": "Providers"
+    },
+    {
+      "name": "core_runtime_dns",
+      "value": "DNS"
+    },
+    {
+      "name": "core_tools_summary",
+      "value": "Inspect the routing rules and providers used by the current session, or troubleshoot DNS."
+    },
+    {
+      "name": "core_rules_help",
+      "value": "See the live routing rules, their destinations, and match counts to understand where connections are sent."
+    },
+    {
+      "name": "core_providers_help",
+      "value": "Providers supply rules or nodes referenced by a profile. Refresh remote providers or check the health of proxy nodes."
+    },
+    {
+      "name": "core_dns_help",
+      "value": "Resolve a domain with the current core and inspect the returned records. Clearing the cache makes the next request resolve again."
+    },
+    {
+      "name": "core_connected_version",
+      "value": "Session connected · mihomo %s"
+    },
+    {
+      "name": "core_busy",
+      "value": "Working…"
+    },
+    {
+      "name": "core_health_complete",
+      "value": "Provider health check complete"
+    },
+    {
+      "name": "core_provider_updated",
+      "value": "Provider updated"
+    },
+    {
+      "name": "core_dns_cleared",
+      "value": "DNS cache cleared"
+    },
+    {
+      "name": "core_rule_hits",
+      "value": "%s · %s matches"
+    },
+    {
+      "name": "core_proxy_provider_info",
+      "value": "Proxy provider · %s · %s items"
+    },
+    {
+      "name": "core_rule_provider_info",
+      "value": "Rule provider · %s · %s items"
+    },
+    {
+      "name": "core_dns_answers",
+      "value": "Answers"
+    },
+    {
+      "name": "core_dns_authority",
+      "value": "Authority records"
+    },
+    {
+      "name": "core_dns_additional",
+      "value": "Additional records"
+    },
+    {
+      "name": "backup_saved",
+      "value": "Profile backup saved"
+    },
+    {
+      "name": "backup_restored",
+      "value": "Profiles added to your library"
+    },
+    {
+      "name": "backup_size_error",
+      "value": "The backup is empty or exceeds 16 MiB."
+    },
+    {
+      "name": "backup_error",
+      "value": "Could not process the backup. Check the address, credentials, or file and try again."
+    },
+    {
+      "name": "backup_busy",
+      "value": "Processing backup…"
+    },
+    {
+      "name": "webdav_help",
+      "value": "Save profile backups to a WebDAV server using an HTTPS file address. Restoring adds profiles from the backup to your library."
+    },
+    {
+      "name": "webdav_empty",
+      "value": "No WebDAV configurations"
+    },
+    {
+      "name": "webdav_add",
+      "value": "Add WebDAV configuration"
+    },
+    {
+      "name": "webdav_connection",
+      "value": "WebDAV configuration"
+    },
+    {
+      "name": "webdav_name",
+      "value": "Configuration name"
+    },
+    {
+      "name": "webdav_required",
+      "value": "Enter a name and a valid HTTPS file address."
+    },
+    {
+      "name": "webdav_endpoint_error",
+      "value": "Enter the HTTPS address of the backup file."
+    },
+    {
+      "name": "webdav_save_error",
+      "value": "Could not save changes. Check secure storage and try again."
+    },
+    {
+      "name": "webdav_load_error",
+      "value": "Could not read saved credentials. Enter them again."
+    },
+    {
+      "name": "webdav_remove",
+      "value": "Remove local configuration"
+    },
+    {
+      "name": "webdav_remove_hint",
+      "value": "You will need to enter connection information again. The server backup will remain available."
+    },
+    {
+      "name": "webdav_http_error",
+      "value": "WebDAV returned HTTP %s"
+    },
+    {
+      "name": "webdav_uploaded",
+      "value": "Profile backup uploaded"
+    },
+    {
+      "name": "logs_by_session",
+      "value": "By session"
+    },
+    {
+      "name": "logs_by_day",
+      "value": "By day"
+    },
+    {
+      "name": "logs_by_month",
+      "value": "By month"
+    },
+    {
+      "name": "logs_by_year",
+      "value": "By year"
+    },
+    {
+      "name": "logs_all_levels",
+      "value": "All levels"
+    },
+    {
+      "name": "logs_undated",
+      "value": "Older logs · date unknown"
+    },
+    {
+      "name": "logs_more",
+      "value": "Show older entries"
+    },
+    {
+      "name": "logs_cleared",
+      "value": "Run logs cleared"
+    },
+    {
+      "name": "action_save",
+      "value": "Save"
+    },
+    {
+      "name": "logs_clear_all_hint",
+      "value": "This clears all connection session logs saved on this device."
+    },
+    {
+      "name": "dns_mode_help",
+      "value": "redir-host returns real IP addresses. fake-ip returns temporary addresses so the core can use the domain for routing."
+    },
+    {
+      "name": "network_stack_help",
+      "value": "The stack controls how the virtual adapter handles packets. gVisor handles them in user space, system uses the OS stack, and mixed combines both by protocol."
+    },
+    {
+      "name": "network_mtu_help",
+      "value": "The largest packet, in bytes, that the virtual adapter can carry. Changes apply the next time you connect."
+    },
+    {
+      "name": "appearance_motion",
+      "value": "Motion"
+    },
+    {
+      "name": "typography_title",
+      "value": "Typography"
+    },
+    {
+      "name": "typography_family",
+      "value": "Font family"
+    },
+    {
+      "name": "typography_serif",
+      "value": "Serif"
+    },
+    {
+      "name": "typography_mono",
+      "value": "Monospace"
+    },
+    {
+      "name": "typography_size",
+      "value": "Text size"
+    },
+    {
+      "name": "typography_weight",
+      "value": "Font weight"
+    },
+    {
+      "name": "typography_regular",
+      "value": "Regular"
+    },
+    {
+      "name": "typography_medium",
+      "value": "Medium"
+    },
+    {
+      "name": "typography_bold",
+      "value": "Bold"
+    },
+    {
+      "name": "typography_reset",
+      "value": "Reset to default"
+    },
+    {
+      "name": "typography_preview",
+      "value": "Select a route to connect"
+    },
+    {
+      "name": "typography_error",
+      "value": "Could not save typography. Try again."
+    },
+    {
+      "name": "about_info",
+      "value": "App information"
+    },
+    {
+      "name": "about_help",
+      "value": "Support and licenses"
+    },
+    {
+      "name": "about_os",
+      "value": "Supported OS"
+    },
+    {
+      "name": "about_os_value",
+      "value": "HarmonyOS 6.1 or later"
+    },
+    {
+      "name": "about_copy_version",
+      "value": "Copy version information"
+    },
+    {
+      "name": "about_copied",
+      "value": "Version information copied"
+    },
+    {
+      "name": "about_licenses",
+      "value": "Third-party licenses"
+    },
+    {
+      "name": "about_license_loading",
+      "value": "Loading license…"
+    },
+    {
+      "name": "about_license_error",
+      "value": "Could not load this license"
+    },
+    {
+      "name": "about_update",
+      "value": "App updates"
+    },
+    {
+      "name": "about_update_check",
+      "value": "Check for updates"
+    },
+    {
+      "name": "about_update_unchecked",
+      "value": "Not checked"
+    },
+    {
+      "name": "about_update_pending",
+      "value": "Checking…"
+    },
+    {
+      "name": "about_update_unavailable",
+      "value": "AppGallery cannot check for updates for this installation"
+    },
+    {
+      "name": "about_update_available",
+      "value": "Update available"
+    },
+    {
+      "name": "about_update_no_result",
+      "value": "No update available in AppGallery"
+    },
+    {
+      "name": "about_update_error",
+      "value": "Could not check for updates. Try again later."
+    },
+    {
+      "name": "about_update_last",
+      "value": "Last successful check"
+    },
+    {
+      "name": "about_update_open",
+      "value": "View in AppGallery"
+    },
+    {
+      "name": "about_update_open_error",
+      "value": "Could not open the AppGallery update. Try again."
+    },
+    {
+      "name": "agreement_title",
+      "value": "User agreement and disclaimer"
+    },
+    {
+      "name": "agreement_intro",
+      "value": "Before using the app, read this agreement, especially the sections on regional compliance, responsibility for individual conduct, and limits of liability."
+    },
+    {
+      "name": "agreement_version",
+      "value": "Agreement version %d"
+    },
+    {
+      "name": "agreement_disclaimer",
+      "value": "Software risks and limits of liability"
+    },
+    {
+      "name": "agreement_disclaimer_body",
+      "value": "To the extent permitted by applicable law, the software is provided as is. The developers do not guarantee continuous availability, compatibility with all environments, fitness for a particular purpose, specific connection outcomes, anonymity, security, or the continuity of critical operations. Responsibility for losses involving device failures, user configurations, network disruptions, or third-party services depends on their actual cause and applicable law. Your statutory rights and remedies continue to apply. This agreement does not exclude or limit liability that the developers cannot lawfully exclude or limit, including liability for personal injury or for property damage caused by intent or gross negligence."
+    },
+    {
+      "name": "agreement_scope",
+      "value": "Purpose and neutrality"
+    },
+    {
+      "name": "agreement_scope_body",
+      "value": "VelaLink is a general-purpose network tool for managing configurations, forwarding traffic according to rules, and diagnosing connections in authorized settings. It applies configurations through the system VPN and may send requests to test endpoints. Support for a protocol, rule, or route indicates technical compatibility. The software was not designed to facilitate unlawful circumvention of network access restrictions, evasion of lawful regulatory controls, or any other unlawful conduct. Neither the software nor its documentation authorizes access to any particular site, content, platform, or region, determines whether such access is lawful, or guarantees reachability."
+    },
+    {
+      "name": "agreement_use",
+      "value": "Authorized and prohibited uses"
+    },
+    {
+      "name": "agreement_use_body",
+      "value": "Use the software only with devices, networks, configurations, and services you are authorized to use. Obtain the necessary authorization before connecting to someone else’s network, using a third-party connection, or acting for an organization. Do not use the software to violate applicable network connection or access rules, gain unauthorized access, disrupt networks, infringe others’ rights, or offer a network service without a legally required authorization. Being able to download, install, configure, or connect with the software does not establish that a use is lawful."
+    },
+    {
+      "name": "agreement_record",
+      "value": "Local confirmation and changes"
+    },
+    {
+      "name": "agreement_record_body",
+      "value": "You may decline this agreement or stop using the software at any time. The app stores only the accepted agreement version on this device. It requires no personal information for confirmation and does not upload the record. When renewed confirmation is needed, the app shows the revised agreement at the next launch. Applicable law and dispute resolution are determined by the governing legal rules. An invalid or inapplicable provision does not affect provisions that can apply independently."
+    },
+    {
+      "name": "agreement_confirm",
+      "value": "I have read and agree to the user agreement and disclaimer"
+    },
+    {
+      "name": "agreement_decline",
+      "value": "Decline and exit"
+    },
+    {
+      "name": "agreement_continue",
+      "value": "Agree and continue"
+    },
+    {
+      "name": "agreement_save_error",
+      "value": "Could not save your confirmation. Try again."
+    },
+    {
+      "name": "agreement_exit_error",
+      "value": "Could not close the app. Try again."
+    },
+    {
+      "name": "agreement_read",
+      "value": "Read agreement and disclaimer"
+    },
+    {
+      "name": "agreement_third_party",
+      "value": "Third-party configurations and services"
+    },
+    {
+      "name": "agreement_third_party_body",
+      "value": "The VelaLink project does not operate or sell proxy nodes, subscriptions, or network access services. The nodes, subscriptions, DNS services, and backup servers you choose are operated by their respective providers. Their content, fees, availability, and data handling are subject to the applicable terms. A service name in a configuration or diagnostic result identifies its source or technical role and does not imply a partnership, endorsement, or guarantee."
+    },
+    {
+      "name": "agreement_network",
+      "value": "Network effects and limits of tests"
+    },
+    {
+      "name": "agreement_network_body",
+      "value": "VPN and routing settings may change traffic paths and DNS resolution and affect connectivity. Speed and connectivity tests can contact preset or configured test addresses. A result reflects that test only and does not establish that all traffic follows the same path or that other services are reachable. Verify your configuration in an authorized environment, keep necessary backups, and disconnect in the app or in system VPN settings if a problem occurs."
+    },
+    {
+      "name": "agreement_data",
+      "value": "Network requests and data"
+    },
+    {
+      "name": "agreement_data_body",
+      "value": "Refreshing subscriptions or rule sets contacts the addresses in your configuration. If automatic refresh is enabled, the app may make those requests on the configured schedule. Exit IP checks supply the public IP address to third-party lookup services. You can check manually or separately enable automatic checks in the first-use prompt or on the home screen. WebDAV backups use the server you configure. Configurations, logs, and exports may contain network addresses and credentials. Review and redact them before sharing."
+    },
+    {
+      "name": "agreement_distribution",
+      "value": "Third-party distribution and licenses"
+    },
+    {
+      "name": "agreement_distribution_body",
+      "value": "Third parties who modify, repackage, redistribute, or provide related services are legally responsible for the content, services, and commitments they provide. Without authorization, third parties must not misrepresent themselves as VelaLink or its developers or maintainers in promotion, fee collection, service operation, or claims of endorsement. Applicable open-source and third-party component licenses remain in effect. This agreement does not diminish the rights they grant."
+    },
+    {
+      "name": "exit_ip_auto_title",
+      "value": "Automatic exit IP checks"
+    },
+    {
+      "name": "exit_ip_auto_message",
+      "value": "When enabled, the home screen checks your exit IP automatically. IPQuery identifies the public IP address of the request. The app sends that address to IP99 for a network-type and risk lookup. Results are for diagnostics only. You can choose manual checks and change this setting on the home screen."
+    },
+    {
+      "name": "exit_ip_auto_manual",
+      "value": "Manual only"
+    },
+    {
+      "name": "exit_ip_auto_enable",
+      "value": "Enable automatic checks"
+    },
+    {
+      "name": "exit_ip_auto_active",
+      "value": "Automatic checks on"
+    },
+    {
+      "name": "agreement_notice",
+      "value": "Important notice"
+    },
+    {
+      "name": "agreement_notice_body",
+      "value": "Rules on VPNs, proxies, and international network access may differ by country and region. Before connecting, check the rules that apply to you and obtain any necessary authorization. If you cannot confirm that a use is permitted, pause the relevant activity. Pay particular attention to Regional compliance, Individual conduct and responsibility, and Software risks and limits of liability."
+    },
+    {
+      "name": "agreement_regions",
+      "value": "Regional compliance"
+    },
+    {
+      "name": "agreement_regions_body",
+      "value": "Rules on VPNs, proxies, international network access, network access services, and operating authorizations may differ by country or region and may change. Check applicable laws, regulations, and authorization conditions in light of where you actually use the software and where relevant networks and services are located. Check again when you move, change networks, or change the purpose of use. Permission in one place may not extend to another place or situation.\n\nWhen using international networks, cross-border communications, or related network services in mainland China, consult the current rules and requirements of the relevant authorities. If a license, approval, or particular means of access is legally required, satisfy those conditions first. If you cannot confirm which rules apply or whether you are authorized, do not enable the relevant features and consult the local authority or a qualified legal professional."
+    },
+    {
+      "name": "agreement_responsibility",
+      "value": "Individual conduct and responsibility"
+    },
+    {
+      "name": "agreement_responsibility_body",
+      "value": "You choose which configurations to import, which third-party services to use, and which access requests to initiate. You are legally responsible for your own conduct and its consequences as applicable. Publishing the tool, supporting technical standards, and providing general documentation do not in themselves constitute direction, delegation, participation, authorization, or a guarantee by the developers for your particular conduct. Using the software does not in itself create an agency or joint business relationship.\n\nCivil, administrative, or criminal liability that the law assigns to an individual does not shift to the developers merely because the individual uses this tool or accepts this agreement. Responsibility is determined by the actual conduct, causation, and applicable law. The developers remain responsible for obligations and liabilities the law assigns to them."
+    }
+  ]
+}

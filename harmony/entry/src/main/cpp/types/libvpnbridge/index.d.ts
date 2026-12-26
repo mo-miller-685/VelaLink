@@ -1,0 +1,30 @@
+export const inspect: (path: string, family: number) => string;
+export const inspectAsync: (path: string, family: number) => Promise<string>;
+export const start: (path: string, node: string, home: string, fd: number, policy: number, options: string) => Promise<string>;
+export const probe: (path: string, query: string, family: number) => Promise<string>;
+export const switchNode: (path: string, node: string) => Promise<string>;
+export const selectGroup: (path: string, group: string, member: string) => Promise<string>;
+export const coreOperation: (action: string, value: string) => Promise<string>;
+export const closeFlow: (id: string) => void;
+export const stop: () => void;
+export const stats: () => string;
+export const logs: (home: string, offset: string) => string;
+export const clearLogs: (home: string) => string;
+export const ownerExited: (pid: number) => boolean;
+
+declare const bridge: {
+  inspect: typeof inspect;
+  inspectAsync: typeof inspectAsync;
+  start: typeof start;
+  probe: typeof probe;
+  switchNode: typeof switchNode;
+  selectGroup: typeof selectGroup;
+  coreOperation: typeof coreOperation;
+  closeFlow: typeof closeFlow;
+  stop: typeof stop;
+  stats: typeof stats;
+  logs: typeof logs;
+  clearLogs: typeof clearLogs;
+  ownerExited: typeof ownerExited;
+};
+export default bridge;

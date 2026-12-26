@@ -1,0 +1,1688 @@
+{
+  "string": [
+    {
+      "name": "exit_ip_title",
+      "value": "出口 IP"
+    },
+    {
+      "name": "exit_ip_check",
+      "value": "检测"
+    },
+    {
+      "name": "exit_ip_refresh",
+      "value": "重新检测"
+    },
+    {
+      "name": "exit_ip_loading",
+      "value": "检测中"
+    },
+    {
+      "name": "exit_ip_type",
+      "value": "IP 类型"
+    },
+    {
+      "name": "exit_ip_risk",
+      "value": "第三方风险评分"
+    },
+    {
+      "name": "exit_ip_unknown",
+      "value": "未知"
+    },
+    {
+      "name": "exit_ip_no_evidence",
+      "value": "未收录"
+    },
+    {
+      "name": "exit_ip_stale_evidence",
+      "value": "历史证据已过期"
+    },
+    {
+      "name": "exit_ip_datacenter",
+      "value": "机房"
+    },
+    {
+      "name": "exit_ip_residential",
+      "value": "住宅宽带"
+    },
+    {
+      "name": "exit_ip_mobile",
+      "value": "移动网络"
+    },
+    {
+      "name": "exit_ip_enterprise",
+      "value": "企业网关"
+    },
+    {
+      "name": "exit_ip_proxy",
+      "value": "代理"
+    },
+    {
+      "name": "exit_ip_dialup",
+      "value": "拨号池"
+    },
+    {
+      "name": "exit_ip_cloud",
+      "value": "云服务"
+    },
+    {
+      "name": "exit_ip_cloud_phone",
+      "value": "云手机"
+    },
+    {
+      "name": "exit_ip_hijacked",
+      "value": "被劫持代理"
+    },
+    {
+      "name": "exit_ip_checked_at",
+      "value": "%s 检测 · IPQuery / IP99"
+    },
+    {
+      "name": "exit_ip_description",
+      "value": "检测时，IPQuery 会识别本次请求的公网地址，该地址随后会发送至 IP99 查询网络类型和风险。结果仅供诊断参考。"
+    },
+    {
+      "name": "exit_ip_error",
+      "value": "检测服务暂时不可用，请稍后重试。"
+    },
+    {
+      "name": "data_recent_peak",
+      "value": "采样峰值"
+    },
+    {
+      "name": "config_card_refreshed",
+      "value": "更新 %s"
+    },
+    {
+      "name": "config_card_quota_unavailable",
+      "value": "未提供用量"
+    },
+    {
+      "name": "config_card_total_quota",
+      "value": "总额度 %s"
+    },
+    {
+      "name": "config_card_used_quota",
+      "value": "已用 %s"
+    },
+    {
+      "name": "config_card_valid_until",
+      "value": "到期 %s"
+    },
+    {
+      "name": "config_card_quota_percent",
+      "value": "已使用订阅用量的 %s%%"
+    },
+    {
+      "name": "subscription_interval",
+      "value": "更新间隔"
+    },
+    {
+      "name": "subscription_last_update",
+      "value": "最近更新"
+    },
+    {
+      "name": "appearance_empty_motion",
+      "value": "播放空状态动效"
+    },
+    {
+      "name": "diagnostics_connectivity",
+      "value": "连通性"
+    },
+    {
+      "name": "diagnostics_network",
+      "value": "当前网络"
+    },
+    {
+      "name": "diagnostics_forwarding",
+      "value": "应用转发"
+    },
+    {
+      "name": "diagnostics_testing",
+      "value": "正在检测应用转发…"
+    },
+    {
+      "name": "diagnostics_dns_mode",
+      "value": "DNS 模式"
+    },
+    {
+      "name": "diagnostics_dns_profile",
+      "value": "跟随配置"
+    },
+    {
+      "name": "diagnostics_address_tests",
+      "value": "地址检测"
+    },
+    {
+      "name": "connections_empty_title",
+      "value": "暂无活动连接"
+    },
+    {
+      "name": "connections_empty_detail",
+      "value": "经过 VelaLink 的活动连接会显示在这里。"
+    },
+    {
+      "name": "connections_no_match",
+      "value": "没有匹配的连接"
+    },
+    {
+      "name": "connections_no_match_detail",
+      "value": "调整搜索词或清除筛选，查看其他活动连接。"
+    },
+    {
+      "name": "action_clear_filters",
+      "value": "清除筛选"
+    },
+    {
+      "name": "connection_path_section",
+      "value": "连接路径"
+    },
+    {
+      "name": "connection_transfer_section",
+      "value": "传输统计"
+    },
+    {
+      "name": "logs_loading",
+      "value": "正在读取日志"
+    },
+    {
+      "name": "logs_load_failed",
+      "value": "暂时读不到运行日志"
+    },
+    {
+      "name": "nodes_no_match",
+      "value": "没有匹配的节点"
+    },
+    {
+      "name": "nodes_no_groups_match",
+      "value": "没有匹配的代理组成员"
+    },
+    {
+      "name": "usage_live",
+      "value": "实时"
+    },
+    {
+      "name": "usage_today",
+      "value": "今天"
+    },
+    {
+      "name": "usage_live_rate",
+      "value": "当前速率"
+    },
+    {
+      "name": "usage_total",
+      "value": "用量合计"
+    },
+    {
+      "name": "usage_scope",
+      "value": "统计范围 · 经过 VelaLink 的流量"
+    },
+    {
+      "name": "usage_chart",
+      "value": "柱图"
+    },
+    {
+      "name": "usage_table",
+      "value": "明细"
+    },
+    {
+      "name": "usage_period",
+      "value": "时段"
+    },
+    {
+      "name": "usage_live_note",
+      "value": "本次会话的累计流量"
+    },
+    {
+      "name": "usage_empty_title",
+      "value": "所选时段暂无数据"
+    },
+    {
+      "name": "usage_empty_detail",
+      "value": "建立连接后，VelaLink 会记录经过隧道的流量。"
+    },
+    {
+      "name": "nodes_view_mode",
+      "value": "节点视图"
+    },
+    {
+      "name": "nodes_select_for_details",
+      "value": "选择节点查看详情"
+    },
+    {
+      "name": "settings_update_on_start",
+      "value": "启动时更新订阅"
+    },
+    {
+      "name": "settings_auto_update_note",
+      "value": "应用在前台检查更新，正在使用的订阅会在 VPN 断开后检查。关闭自动更新将同时停用定时更新和启动时更新。"
+    },
+    {
+      "name": "nodes_probe_incomplete",
+      "value": "节点测速未通过"
+    },
+    {
+      "name": "nodes_view_tabs",
+      "value": "标签页"
+    },
+    {
+      "name": "nodes_view_list",
+      "value": "列表"
+    },
+    {
+      "name": "nodes_view_groups",
+      "value": "代理组"
+    },
+    {
+      "name": "nodes_detail",
+      "value": "节点详情"
+    },
+    {
+      "name": "nodes_close_detail",
+      "value": "关闭节点详情"
+    },
+    {
+      "name": "nodes_delay",
+      "value": "延迟"
+    },
+    {
+      "name": "nodes_selected",
+      "value": "已选节点"
+    },
+    {
+      "name": "nodes_use",
+      "value": "使用此节点"
+    },
+    {
+      "name": "nodes_retest",
+      "value": "重新测速"
+    },
+    {
+      "name": "module_desc",
+      "value": "VelaLink 移动客户端"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "VelaLink 移动客户端"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "VelaLink"
+    },
+    {
+      "name": "tab_home",
+      "value": "首页"
+    },
+    {
+      "name": "tab_routes",
+      "value": "线路"
+    },
+    {
+      "name": "tab_connections",
+      "value": "连接"
+    },
+    {
+      "name": "tab_settings",
+      "value": "设置"
+    },
+    {
+      "name": "title_import",
+      "value": "导入配置"
+    },
+    {
+      "name": "title_preview",
+      "value": "配置预览"
+    },
+    {
+      "name": "title_manage",
+      "value": "管理配置"
+    },
+    {
+      "name": "title_order",
+      "value": "配置顺序"
+    },
+    {
+      "name": "title_profile",
+      "value": "配置详情"
+    },
+    {
+      "name": "title_source",
+      "value": "配置内容"
+    },
+    {
+      "name": "title_nodes",
+      "value": "节点搜索"
+    },
+    {
+      "name": "title_node_select",
+      "value": "节点选择"
+    },
+    {
+      "name": "title_groups",
+      "value": "代理组"
+    },
+    {
+      "name": "title_core_tools",
+      "value": "内核工具"
+    },
+    {
+      "name": "title_apps",
+      "value": "应用分流"
+    },
+    {
+      "name": "title_diagnostics",
+      "value": "网络诊断"
+    },
+    {
+      "name": "title_logs",
+      "value": "运行日志"
+    },
+    {
+      "name": "title_usage",
+      "value": "用量统计"
+    },
+    {
+      "name": "title_active_connections",
+      "value": "活动连接"
+    },
+    {
+      "name": "title_connection_details",
+      "value": "连接详情"
+    },
+    {
+      "name": "title_backup",
+      "value": "备份与恢复"
+    },
+    {
+      "name": "title_theme",
+      "value": "外观与语言"
+    },
+    {
+      "name": "title_about",
+      "value": "关于 VelaLink"
+    },
+    {
+      "name": "mode_proxy",
+      "value": "代理模式"
+    },
+    {
+      "name": "mode_ipv6",
+      "value": "IPv6 分流"
+    },
+    {
+      "name": "action_import_backup",
+      "value": "添加备用配置"
+    },
+    {
+      "name": "action_probe_nodes",
+      "value": "节点测速"
+    },
+    {
+      "name": "action_verify_again",
+      "value": "重新验证"
+    },
+    {
+      "name": "action_connect",
+      "value": "建立连接"
+    },
+    {
+      "name": "action_disconnect",
+      "value": "断开连接"
+    },
+    {
+      "name": "action_retry",
+      "value": "重试连接"
+    },
+    {
+      "name": "action_cancel_connection",
+      "value": "取消连接"
+    },
+    {
+      "name": "action_stop_vpn",
+      "value": "停止 VPN"
+    },
+    {
+      "name": "action_retry_stop",
+      "value": "重试停止"
+    },
+    {
+      "name": "status_stopping",
+      "value": "正在断开"
+    },
+    {
+      "name": "status_idle",
+      "value": "未连接"
+    },
+    {
+      "name": "status_connecting",
+      "value": "正在连接"
+    },
+    {
+      "name": "status_connected",
+      "value": "已连接"
+    },
+    {
+      "name": "status_failed",
+      "value": "连接失败"
+    },
+    {
+      "name": "status_verifying",
+      "value": "正在验证"
+    },
+    {
+      "name": "status_unverified",
+      "value": "隧道已启动"
+    },
+    {
+      "name": "status_unselected",
+      "value": "未选择"
+    },
+    {
+      "name": "status_active",
+      "value": "使用中"
+    },
+    {
+      "name": "status_backup",
+      "value": "备用配置"
+    },
+    {
+      "name": "config_current",
+      "value": "当前配置"
+    },
+    {
+      "name": "config_current_node",
+      "value": "当前节点"
+    },
+    {
+      "name": "config_name",
+      "value": "配置名称"
+    },
+    {
+      "name": "config_source",
+      "value": "配置来源"
+    },
+    {
+      "name": "config_nodes",
+      "value": "节点"
+    },
+    {
+      "name": "config_reference_latency",
+      "value": "参考延迟"
+    },
+    {
+      "name": "config_no_profiles",
+      "value": "还没有配置。"
+    },
+    {
+      "name": "config_missing",
+      "value": "配置已移除或不存在。"
+    },
+    {
+      "name": "config_add_to_show_nodes",
+      "value": "导入配置后可查看节点与参考延迟"
+    },
+    {
+      "name": "config_import_hint",
+      "value": "导入订阅、配置文件或 vela:// 链接以添加线路。"
+    },
+    {
+      "name": "config_import_input",
+      "value": "输入订阅地址，或粘贴 vela://、JSON、Clash YAML、分享链接或 base64 配置。"
+    },
+    {
+      "name": "config_read_shared_file",
+      "value": "读取分享的配置文件"
+    },
+    {
+      "name": "config_subscription",
+      "value": "订阅链接"
+    },
+    {
+      "name": "config_read",
+      "value": "读取配置"
+    },
+    {
+      "name": "config_local_file",
+      "value": "本地配置文件"
+    },
+    {
+      "name": "config_none_pending",
+      "value": "没有待添加的配置。"
+    },
+    {
+      "name": "config_add",
+      "value": "添加配置"
+    },
+    {
+      "name": "config_preview_nodes",
+      "value": "节点预览"
+    },
+    {
+      "name": "config_skipped",
+      "value": "已跳过"
+    },
+    {
+      "name": "config_scan_qr",
+      "value": "扫码"
+    },
+    {
+      "name": "config_share",
+      "value": "分享配置"
+    },
+    {
+      "name": "config_share_qr",
+      "value": "二维码"
+    },
+    {
+      "name": "config_share_qr_label",
+      "value": "配置分享二维码"
+    },
+    {
+      "name": "config_share_qr_hint",
+      "value": "用另一台设备的 VelaLink 扫码导入"
+    },
+    {
+      "name": "config_share_file",
+      "value": "配置原文文件"
+    },
+    {
+      "name": "config_more_actions",
+      "value": "更多配置操作"
+    },
+    {
+      "name": "config_name_hint",
+      "value": "请输入配置名称"
+    },
+    {
+      "name": "data_download_speed",
+      "value": "下载速度"
+    },
+    {
+      "name": "data_upload_speed",
+      "value": "上传速度"
+    },
+    {
+      "name": "data_download",
+      "value": "下载"
+    },
+    {
+      "name": "data_upload",
+      "value": "上传"
+    },
+    {
+      "name": "data_session",
+      "value": "本次连接"
+    },
+    {
+      "name": "data_session_traffic",
+      "value": "本次流量"
+    },
+    {
+      "name": "data_traffic",
+      "value": "流量统计"
+    },
+    {
+      "name": "data_recent_24_seconds",
+      "value": "最近 24 秒"
+    },
+    {
+      "name": "data_traffic_empty",
+      "value": "连接后显示实时流量"
+    },
+    {
+      "name": "conn_usage_group",
+      "value": "连接与用量"
+    },
+    {
+      "name": "conn_network_group",
+      "value": "网络与应用"
+    },
+    {
+      "name": "conn_search",
+      "value": "搜索域名或地址"
+    },
+    {
+      "name": "conn_none",
+      "value": "当前没有匹配的活动连接。"
+    },
+    {
+      "name": "conn_list_limit",
+      "value": "当前列表最多显示 200 条连接。"
+    },
+    {
+      "name": "conn_select",
+      "value": "选择一条活动连接查看详情。"
+    },
+    {
+      "name": "conn_ended",
+      "value": "这条连接已结束或已离开活动列表。"
+    },
+    {
+      "name": "conn_close_all",
+      "value": "终止全部连接"
+    },
+    {
+      "name": "conn_close",
+      "value": "终止连接"
+    },
+    {
+      "name": "conn_host",
+      "value": "目标域名"
+    },
+    {
+      "name": "conn_address",
+      "value": "目标地址"
+    },
+    {
+      "name": "conn_protocol",
+      "value": "协议"
+    },
+    {
+      "name": "conn_route",
+      "value": "处理方式"
+    },
+    {
+      "name": "conn_start_time",
+      "value": "开始时间"
+    },
+    {
+      "name": "conn_transfer",
+      "value": "下载 / 上传"
+    },
+    {
+      "name": "app_network_core",
+      "value": "网络内核"
+    },
+    {
+      "name": "app_share_diagnostics",
+      "value": "分享诊断摘要"
+    },
+    {
+      "name": "action_remove",
+      "value": "移除"
+    },
+    {
+      "name": "action_move_up",
+      "value": "上移"
+    },
+    {
+      "name": "action_move_down",
+      "value": "下移"
+    },
+    {
+      "name": "action_clear",
+      "value": "清空"
+    },
+    {
+      "name": "action_share",
+      "value": "分享"
+    },
+    {
+      "name": "action_back",
+      "value": "返回"
+    },
+    {
+      "name": "action_cancel",
+      "value": "取消"
+    },
+    {
+      "name": "action_previous",
+      "value": "上一页"
+    },
+    {
+      "name": "action_next",
+      "value": "下一页"
+    },
+    {
+      "name": "action_refresh",
+      "value": "刷新列表"
+    },
+    {
+      "name": "action_update",
+      "value": "更新"
+    },
+    {
+      "name": "action_search",
+      "value": "查询"
+    },
+    {
+      "name": "action_health_check",
+      "value": "健康检查"
+    },
+    {
+      "name": "settings_select",
+      "value": "选择一个设置项"
+    },
+    {
+      "name": "settings_network_group",
+      "value": "连接与分流"
+    },
+    {
+      "name": "settings_profiles_group",
+      "value": "配置与数据"
+    },
+    {
+      "name": "settings_diagnostics_group",
+      "value": "诊断与工具"
+    },
+    {
+      "name": "settings_app_group",
+      "value": "应用"
+    },
+    {
+      "name": "settings_advanced_network",
+      "value": "高级网络设置"
+    },
+    {
+      "name": "settings_advanced_network_details",
+      "value": "DNS、TUN 与本地代理"
+    },
+    {
+      "name": "settings_tun",
+      "value": "TUN 与本地代理"
+    },
+    {
+      "name": "settings_auto_update",
+      "value": "订阅自动更新"
+    },
+    {
+      "name": "settings_exit",
+      "value": "退出应用"
+    },
+    {
+      "name": "settings_resize_list",
+      "value": "调整设置列表宽度"
+    },
+    {
+      "name": "theme_system",
+      "value": "跟随系统"
+    },
+    {
+      "name": "theme_light",
+      "value": "浅色"
+    },
+    {
+      "name": "theme_dark",
+      "value": "深色"
+    },
+    {
+      "name": "settings_off",
+      "value": "关闭"
+    },
+    {
+      "name": "settings_hours_6",
+      "value": "6 小时"
+    },
+    {
+      "name": "settings_hours_12",
+      "value": "12 小时"
+    },
+    {
+      "name": "settings_hours_24",
+      "value": "24 小时"
+    },
+    {
+      "name": "policy_rule",
+      "value": "规则"
+    },
+    {
+      "name": "policy_global",
+      "value": "全局"
+    },
+    {
+      "name": "policy_direct",
+      "value": "直连"
+    },
+    {
+      "name": "logs_empty",
+      "value": "当前没有日志。连接 VPN 后，核心日志会显示在这里。"
+    },
+    {
+      "name": "network_scope",
+      "value": "接管范围"
+    },
+    {
+      "name": "network_access",
+      "value": "接入方式"
+    },
+    {
+      "name": "network_stack",
+      "value": "协议栈"
+    },
+    {
+      "name": "network_mtu_save",
+      "value": "保存 MTU"
+    },
+    {
+      "name": "network_next_session",
+      "value": "下次连接时生效。"
+    },
+    {
+      "name": "network_local_proxy",
+      "value": "本地代理"
+    },
+    {
+      "name": "network_port_save",
+      "value": "保存端口"
+    },
+    {
+      "name": "network_mixed_port_hint",
+      "value": "HTTP 和 SOCKS5 共用 127.0.0.1 上的端口。输入 0 可关闭。"
+    },
+    {
+      "name": "network_default_policy",
+      "value": "默认策略"
+    },
+    {
+      "name": "network_package_name",
+      "value": "应用包名"
+    },
+    {
+      "name": "network_app_policy",
+      "value": "应用策略"
+    },
+    {
+      "name": "network_save_app_rule",
+      "value": "保存应用规则"
+    },
+    {
+      "name": "network_vpn_status",
+      "value": "VPN 状态"
+    },
+    {
+      "name": "network_verification_method",
+      "value": "验证方式"
+    },
+    {
+      "name": "network_native_ipv6",
+      "value": "原生 IPv6"
+    },
+    {
+      "name": "network_outbound_verification",
+      "value": "出站验证"
+    },
+    {
+      "name": "network_test_vpn",
+      "value": "检测 VPN 转发"
+    },
+    {
+      "name": "network_test_native_ipv6",
+      "value": "检测原生 IPv6"
+    },
+    {
+      "name": "network_server_ipv4",
+      "value": "节点 IPv4 出口"
+    },
+    {
+      "name": "network_server_ipv6",
+      "value": "节点 IPv6 出口"
+    },
+    {
+      "name": "network_server_ipv6_entry",
+      "value": "节点 IPv6 入口"
+    },
+    {
+      "name": "network_recent_31_days",
+      "value": "最近 31 天"
+    },
+    {
+      "name": "network_usage_empty",
+      "value": "连接后开始记录用量。"
+    },
+    {
+      "name": "dns_query_cache",
+      "value": "DNS 查询与缓存"
+    },
+    {
+      "name": "dns_mode",
+      "value": "DNS 模式"
+    },
+    {
+      "name": "dns_use_profile",
+      "value": "使用配置内的网络设置"
+    },
+    {
+      "name": "dns_use_profile_hint",
+      "value": "代理模式优先使用 YAML 中的 DNS、Hosts、NTP 和嗅探设置。缺少的项目使用下方设置。"
+    },
+    {
+      "name": "dns_servers",
+      "value": "DNS 服务器（逗号分隔，留空使用默认 DoH）"
+    },
+    {
+      "name": "dns_fallback",
+      "value": "备用 DNS（可选）"
+    },
+    {
+      "name": "dns_fake_ip_filter",
+      "value": "fake-ip 过滤（可选，逗号分隔）"
+    },
+    {
+      "name": "dns_domain_servers",
+      "value": "按域名指定 DNS"
+    },
+    {
+      "name": "dns_domain_servers_hint",
+      "value": "每行填写域名 = 服务器。域名前加 +. 可匹配子域名。"
+    },
+    {
+      "name": "dns_sniffing",
+      "value": "域名嗅探"
+    },
+    {
+      "name": "dns_sniffing_hint",
+      "value": "从 TLS / HTTP / QUIC 中还原目标域名。"
+    },
+    {
+      "name": "dns_save",
+      "value": "保存 DNS 设置"
+    },
+    {
+      "name": "dns_enter_domain",
+      "value": "输入域名"
+    },
+    {
+      "name": "dns_lookup",
+      "value": "查询 DNS"
+    },
+    {
+      "name": "dns_clear_cache",
+      "value": "清除 DNS 缓存"
+    },
+    {
+      "name": "dns_empty_answer",
+      "value": "该类型没有返回应答记录"
+    },
+    {
+      "name": "core_search_rules",
+      "value": "搜索类型、匹配项或出站"
+    },
+    {
+      "name": "core_empty_rules",
+      "value": "没有匹配的运行规则"
+    },
+    {
+      "name": "core_empty_providers",
+      "value": "当前会话没有加载集合"
+    },
+    {
+      "name": "core_connect_hint",
+      "value": "连接 VPN 后可以查看当前规则、更新集合和查询 DNS。"
+    },
+    {
+      "name": "backup_local",
+      "value": "本地备份"
+    },
+    {
+      "name": "backup_local_hint",
+      "value": "备份两种网络模式的配置、订阅链接和覆写规则。恢复时添加到现有线路库。"
+    },
+    {
+      "name": "backup_export",
+      "value": "导出备份文件"
+    },
+    {
+      "name": "backup_restore",
+      "value": "从备份文件恢复"
+    },
+    {
+      "name": "backup_username",
+      "value": "用户名（可选）"
+    },
+    {
+      "name": "backup_password",
+      "value": "密码（可选）"
+    },
+    {
+      "name": "backup_write",
+      "value": "写入备份"
+    },
+    {
+      "name": "backup_download",
+      "value": "下载并恢复"
+    },
+    {
+      "name": "nodes_missing_config",
+      "value": "导入配置后即可查看节点。"
+    },
+    {
+      "name": "nodes_auto_test",
+      "value": "自动测速"
+    },
+    {
+      "name": "groups_missing_config",
+      "value": "导入配置后即可查看代理组。"
+    },
+    {
+      "name": "groups_name",
+      "value": "代理组名称"
+    },
+    {
+      "name": "rules_add",
+      "value": "添加规则"
+    },
+    {
+      "name": "rules_insert",
+      "value": "加入规则"
+    },
+    {
+      "name": "rules_payload",
+      "value": "域名、网段、端口或集合名"
+    },
+    {
+      "name": "config_qr_file_fallback",
+      "value": "内容超出单张二维码容量，已改为分享配置文件。"
+    },
+    {
+      "name": "config_scan_import",
+      "value": "扫码导入"
+    },
+    {
+      "name": "status_stop_failed",
+      "value": "VPN 未能停止"
+    },
+    {
+      "name": "status_preflight",
+      "value": "正在测速，准备建立连接"
+    },
+    {
+      "name": "status_starting_note",
+      "value": "正在建立系统隧道"
+    },
+    {
+      "name": "status_verifying_note",
+      "value": "隧道已启动，正在检查当前线路"
+    },
+    {
+      "name": "status_unverified_note",
+      "value": "HTTPS 检测未通过，可以重新验证"
+    },
+    {
+      "name": "status_stopping_note",
+      "value": "正在关闭系统 VPN"
+    },
+    {
+      "name": "home_choose_profile",
+      "value": "请先导入配置"
+    },
+    {
+      "name": "home_direct_vpn",
+      "value": "系统 VPN · 直接连接"
+    },
+    {
+      "name": "routes_select_profile",
+      "value": "选择一个配置查看详情"
+    },
+    {
+      "name": "connections_select_section",
+      "value": "选择一个连接项目查看详情"
+    },
+    {
+      "name": "app_profile_source_subscription",
+      "value": "订阅"
+    },
+    {
+      "name": "app_profile_source_local",
+      "value": "本地"
+    },
+    {
+      "name": "config_qr_bad_content",
+      "value": "二维码内容为空或过长。"
+    },
+    {
+      "name": "config_qr_generation_failed",
+      "value": "无法生成二维码，请重试或分享配置文件。"
+    },
+    {
+      "name": "config_qr_legacy",
+      "value": "这是旧版多张二维码中的一张，请让发送方分享订阅链接或配置文件。"
+    },
+    {
+      "name": "data_recent_7_days",
+      "value": "最近 7 天"
+    },
+    {
+      "name": "search_groups_or_nodes",
+      "value": "搜索代理组或节点"
+    },
+    {
+      "name": "search_nodes",
+      "value": "搜索节点"
+    },
+    {
+      "name": "scope_all",
+      "value": "全部"
+    },
+    {
+      "name": "scope_previous",
+      "value": "查看前面的分类"
+    },
+    {
+      "name": "scope_next",
+      "value": "查看后面的分类"
+    },
+    {
+      "name": "appearance_color_mode",
+      "value": "配色"
+    },
+    {
+      "name": "appearance_interface_mode",
+      "value": "界面模式"
+    },
+    {
+      "name": "appearance_simple",
+      "value": "简易模式"
+    },
+    {
+      "name": "appearance_professional",
+      "value": "专业模式"
+    },
+    {
+      "name": "appearance_mode_help",
+      "value": "简易模式保留连接、订阅、备份和常用诊断。专业模式额外显示 DNS、TUN、内核工具和运行日志。切换界面模式不会更改连接配置。"
+    },
+    {
+      "name": "settings_language",
+      "value": "应用语言"
+    },
+    {
+      "name": "settings_follow_system",
+      "value": "跟随系统"
+    },
+    {
+      "name": "settings_language_error",
+      "value": "无法切换应用语言，请重试。"
+    },
+    {
+      "name": "settings_theme_error",
+      "value": "无法保存主题，请重试。"
+    },
+    {
+      "name": "about_app_version",
+      "value": "应用版本"
+    },
+    {
+      "name": "about_core_help",
+      "value": "mihomo 是 VelaLink 用来处理代理、分流规则和 DNS 的网络内核。"
+    },
+    {
+      "name": "about_diagnostics",
+      "value": "VelaLink 诊断摘要"
+    },
+    {
+      "name": "about_transfer",
+      "value": "本次流量"
+    },
+    {
+      "name": "core_runtime_rules",
+      "value": "运行规则"
+    },
+    {
+      "name": "core_runtime_providers",
+      "value": "运行集合"
+    },
+    {
+      "name": "core_runtime_dns",
+      "value": "DNS"
+    },
+    {
+      "name": "core_tools_summary",
+      "value": "查看当前会话实际生效的分流规则和集合，或排查 DNS 解析。"
+    },
+    {
+      "name": "core_rules_help",
+      "value": "运行规则显示当前内核已经加载的分流规则、转发目标和命中次数，可用来核对连接会走哪个方向。"
+    },
+    {
+      "name": "core_providers_help",
+      "value": "集合是配置引用的规则或节点来源。支持刷新远程集合和检查代理集合中的节点是否可用。"
+    },
+    {
+      "name": "core_dns_help",
+      "value": "使用当前内核解析指定域名，可检查解析结果是否符合预期。清除缓存后，下次请求会重新解析。"
+    },
+    {
+      "name": "core_connected_version",
+      "value": "会话已连接 · mihomo %s"
+    },
+    {
+      "name": "core_busy",
+      "value": "内核正在处理…"
+    },
+    {
+      "name": "core_health_complete",
+      "value": "集合健康检查已完成"
+    },
+    {
+      "name": "core_provider_updated",
+      "value": "集合已更新"
+    },
+    {
+      "name": "core_dns_cleared",
+      "value": "DNS 缓存已清除"
+    },
+    {
+      "name": "core_rule_hits",
+      "value": "%s · 命中 %s 次"
+    },
+    {
+      "name": "core_proxy_provider_info",
+      "value": "代理集合 · %s · %s 项"
+    },
+    {
+      "name": "core_rule_provider_info",
+      "value": "规则集合 · %s · %s 项"
+    },
+    {
+      "name": "core_dns_answers",
+      "value": "应答"
+    },
+    {
+      "name": "core_dns_authority",
+      "value": "权威记录"
+    },
+    {
+      "name": "core_dns_additional",
+      "value": "附加记录"
+    },
+    {
+      "name": "backup_saved",
+      "value": "配置备份已保存"
+    },
+    {
+      "name": "backup_restored",
+      "value": "备份配置已添加到线路库"
+    },
+    {
+      "name": "backup_size_error",
+      "value": "备份为空或超过 16 MiB。"
+    },
+    {
+      "name": "backup_error",
+      "value": "无法处理备份，请检查地址、凭据或文件后重试。"
+    },
+    {
+      "name": "backup_busy",
+      "value": "正在处理备份…"
+    },
+    {
+      "name": "webdav_help",
+      "value": "在 WebDAV 服务器上保存配置备份。地址需指向一个 HTTPS 文件。恢复会把备份里的配置追加到线路库。"
+    },
+    {
+      "name": "webdav_empty",
+      "value": "还没有 WebDAV 配置"
+    },
+    {
+      "name": "webdav_add",
+      "value": "添加 WebDAV 配置"
+    },
+    {
+      "name": "webdav_connection",
+      "value": "WebDAV 配置"
+    },
+    {
+      "name": "webdav_name",
+      "value": "配置名称"
+    },
+    {
+      "name": "webdav_required",
+      "value": "请填写名称和有效的 HTTPS 文件地址。"
+    },
+    {
+      "name": "webdav_endpoint_error",
+      "value": "请输入指向备份文件的 HTTPS 地址。"
+    },
+    {
+      "name": "webdav_save_error",
+      "value": "无法保存更改，请检查设备的安全存储后重试。"
+    },
+    {
+      "name": "webdav_load_error",
+      "value": "无法读取已保存的凭据，请重新填写。"
+    },
+    {
+      "name": "webdav_remove",
+      "value": "移除本机配置"
+    },
+    {
+      "name": "webdav_remove_hint",
+      "value": "移除后需重新填写连接信息。服务器上的备份文件会保留。"
+    },
+    {
+      "name": "webdav_http_error",
+      "value": "WebDAV 返回 HTTP %s"
+    },
+    {
+      "name": "webdav_uploaded",
+      "value": "配置备份已上传"
+    },
+    {
+      "name": "logs_by_session",
+      "value": "按连接会话"
+    },
+    {
+      "name": "logs_by_day",
+      "value": "按日"
+    },
+    {
+      "name": "logs_by_month",
+      "value": "按月"
+    },
+    {
+      "name": "logs_by_year",
+      "value": "按年"
+    },
+    {
+      "name": "logs_all_levels",
+      "value": "全部级别"
+    },
+    {
+      "name": "logs_undated",
+      "value": "旧日志 · 日期未知"
+    },
+    {
+      "name": "logs_more",
+      "value": "显示更早的日志"
+    },
+    {
+      "name": "logs_cleared",
+      "value": "运行日志已清空"
+    },
+    {
+      "name": "action_save",
+      "value": "保存"
+    },
+    {
+      "name": "logs_clear_all_hint",
+      "value": "将清空本机保存的所有连接会话日志。"
+    },
+    {
+      "name": "dns_mode_help",
+      "value": "redir-host 返回真实 IP。fake-ip 返回临时地址，由内核保留域名用于分流。"
+    },
+    {
+      "name": "network_stack_help",
+      "value": "协议栈决定虚拟网卡如何处理数据包。gVisor 在用户空间处理，system 使用系统协议栈，mixed 按协议组合两者。"
+    },
+    {
+      "name": "network_mtu_help",
+      "value": "虚拟网卡单个数据包允许的最大字节数。修改后会在下次连接时生效。"
+    },
+    {
+      "name": "appearance_motion",
+      "value": "动效"
+    },
+    {
+      "name": "typography_title",
+      "value": "字体"
+    },
+    {
+      "name": "typography_family",
+      "value": "字体样式"
+    },
+    {
+      "name": "typography_serif",
+      "value": "衬线体"
+    },
+    {
+      "name": "typography_mono",
+      "value": "等宽体"
+    },
+    {
+      "name": "typography_size",
+      "value": "字号"
+    },
+    {
+      "name": "typography_weight",
+      "value": "字重"
+    },
+    {
+      "name": "typography_regular",
+      "value": "标准"
+    },
+    {
+      "name": "typography_medium",
+      "value": "适中"
+    },
+    {
+      "name": "typography_bold",
+      "value": "加粗"
+    },
+    {
+      "name": "typography_reset",
+      "value": "恢复默认"
+    },
+    {
+      "name": "typography_preview",
+      "value": "选择线路后即可连接"
+    },
+    {
+      "name": "typography_error",
+      "value": "无法保存字体设置，请重试"
+    },
+    {
+      "name": "about_info",
+      "value": "应用信息"
+    },
+    {
+      "name": "about_help",
+      "value": "帮助与许可"
+    },
+    {
+      "name": "about_os",
+      "value": "支持系统"
+    },
+    {
+      "name": "about_os_value",
+      "value": "HarmonyOS 6.1 及以上"
+    },
+    {
+      "name": "about_copy_version",
+      "value": "复制版本信息"
+    },
+    {
+      "name": "about_copied",
+      "value": "已复制版本信息"
+    },
+    {
+      "name": "about_licenses",
+      "value": "第三方许可"
+    },
+    {
+      "name": "about_license_loading",
+      "value": "正在读取许可…"
+    },
+    {
+      "name": "about_license_error",
+      "value": "无法读取此许可"
+    },
+    {
+      "name": "about_update",
+      "value": "应用更新"
+    },
+    {
+      "name": "about_update_check",
+      "value": "检查更新"
+    },
+    {
+      "name": "about_update_unchecked",
+      "value": "未检查"
+    },
+    {
+      "name": "about_update_pending",
+      "value": "正在检查…"
+    },
+    {
+      "name": "about_update_unavailable",
+      "value": "此安装渠道无法通过应用市场检查更新"
+    },
+    {
+      "name": "about_update_available",
+      "value": "有可用更新"
+    },
+    {
+      "name": "about_update_no_result",
+      "value": "应用市场暂无可用更新"
+    },
+    {
+      "name": "about_update_error",
+      "value": "检查失败，请稍后重试"
+    },
+    {
+      "name": "about_update_last",
+      "value": "上次成功检查"
+    },
+    {
+      "name": "about_update_open",
+      "value": "在应用市场查看"
+    },
+    {
+      "name": "about_update_open_error",
+      "value": "无法打开应用市场更新，请重试"
+    },
+    {
+      "name": "agreement_title",
+      "value": "用户协议与免责声明"
+    },
+    {
+      "name": "agreement_intro",
+      "value": "使用前请阅读本协议，重点了解地区合规、个人行为责任和责任限制。"
+    },
+    {
+      "name": "agreement_version",
+      "value": "协议版本 %d"
+    },
+    {
+      "name": "agreement_disclaimer",
+      "value": "软件风险与责任限制"
+    },
+    {
+      "name": "agreement_disclaimer_body",
+      "value": "在适用法律允许的范围内，软件按现状提供。开发者不保证功能持续可用、与全部环境兼容、适合特定用途或达到特定连接结果，也不保证匿名、安全或关键业务连续性。设备故障、用户配置、网络中断或第三方服务引发的损失，应按实际原因和适用法律确定责任。你依法享有的权利和救济继续适用。本协议不排除或限制开发者依法应承担且不得免除的责任，包括因人身损害，或因故意、重大过失造成对方财产损失而依法承担的责任。"
+    },
+    {
+      "name": "agreement_scope",
+      "value": "软件用途与中立性"
+    },
+    {
+      "name": "agreement_scope_body",
+      "value": "VelaLink 是通用网络工具，用于在获授权的场景下管理网络配置、按规则转发流量和诊断连接。软件通过系统 VPN 执行配置，也可能向测试地址发出诊断请求。支持某种协议、规则或网络路径，只表示技术兼容。软件未以协助违法绕过网络访问限制（包括违法“翻墙”）、规避依法实施的监管或实施其他违法行为为设计目的。软件及其文档不为任何特定站点、内容、平台或地区的访问提供授权、合规判断或可达性保证。"
+    },
+    {
+      "name": "agreement_use",
+      "value": "授权使用与禁止用途"
+    },
+    {
+      "name": "agreement_use_body",
+      "value": "仅在你有权使用的设备、网络、配置和服务上操作，并在接入他人网络、使用第三方线路或代表组织操作前取得所需授权。请勿用本软件违反适用的网络接入或访问管理规定，实施未经授权的访问、干扰网络、侵害他人合法权益，或未经许可对外提供依法须经许可的网络服务。软件的可下载、可安装、可配置或可连接状态，均不构成合法使用的证明。"
+    },
+    {
+      "name": "agreement_record",
+      "value": "本地确认与协议变更"
+    },
+    {
+      "name": "agreement_record_body",
+      "value": "你可以拒绝本协议或随时停止使用软件。应用只在本机保存已同意的协议版本，无需填写个人信息，确认记录不会上传。条款需要重新确认时，下次启动会先展示新版协议。适用法律及争议处理按法定规则确定；依法无效或不适用的条款，不影响可独立适用的其他条款。"
+    },
+    {
+      "name": "agreement_confirm",
+      "value": "我已阅读并同意用户协议与免责声明"
+    },
+    {
+      "name": "agreement_decline",
+      "value": "不同意并退出"
+    },
+    {
+      "name": "agreement_continue",
+      "value": "同意并继续"
+    },
+    {
+      "name": "agreement_save_error",
+      "value": "无法保存确认，请重试。"
+    },
+    {
+      "name": "agreement_exit_error",
+      "value": "无法退出应用，请重试。"
+    },
+    {
+      "name": "agreement_read",
+      "value": "阅读协议与免责声明"
+    },
+    {
+      "name": "agreement_third_party",
+      "value": "第三方配置与服务"
+    },
+    {
+      "name": "agreement_third_party_body",
+      "value": "VelaLink 项目不运营或销售代理节点、订阅或网络接入服务。你自行选择的节点、订阅、DNS、备份服务器等由各自的提供方运营，其内容、收费、可用性和数据处理适用相应规则。配置或诊断结果中出现服务名称，仅表示配置来源或技术用途，不代表合作、推荐或担保。"
+    },
+    {
+      "name": "agreement_network",
+      "value": "网络影响与检测范围"
+    },
+    {
+      "name": "agreement_network_body",
+      "value": "VPN 和分流设置可能改变流量路径和 DNS 解析，并影响连接可用性。测速和连通性检测可向预设或配置内的测试地址发送请求，结果只反映该次检测，不能证明所有流量走同一路径或服务都能使用。请先在授权环境中验证配置，保留必要备份，出现异常时可在应用或系统 VPN 设置中断开。"
+    },
+    {
+      "name": "agreement_data",
+      "value": "联网功能与数据提示"
+    },
+    {
+      "name": "agreement_data_body",
+      "value": "订阅或规则集合刷新会访问配置中的地址。启用自动刷新后，应用可能按配置发起请求。出口 IP 检测会向第三方查询服务提供检测所需的公网地址。你可以手动检测，也可以在首次提示或首页检测设置中另行开启自动检测。WebDAV 备份使用你设置的服务器。配置、日志或导出文件可能包含网络地址和凭据，分享前请先核对并脱敏。"
+    },
+    {
+      "name": "agreement_distribution",
+      "value": "第三方分发与许可"
+    },
+    {
+      "name": "agreement_distribution_body",
+      "value": "第三方修改、重新打包、分发或提供配套服务的，应对其自行提供的内容、服务和承诺依法负责。未经授权，第三方不得冒用 VelaLink、项目开发者或维护者的名义开展宣传、收取费用、运营服务或声称获得背书。适用的开源和第三方组件许可证各自有效，本协议不减少这些许可证授予的权利。"
+    },
+    {
+      "name": "exit_ip_auto_title",
+      "value": "出口 IP 自动检测"
+    },
+    {
+      "name": "exit_ip_auto_message",
+      "value": "开启后，首页会自动检测出口 IP。IPQuery 会识别本次请求的公网地址，应用会将该地址发送给 IP99 查询网络类型和风险。检测结果仅供诊断参考。你可以选择仅手动检测，也可以在首页修改此设置。"
+    },
+    {
+      "name": "exit_ip_auto_manual",
+      "value": "仅手动检测"
+    },
+    {
+      "name": "exit_ip_auto_enable",
+      "value": "开启自动检测"
+    },
+    {
+      "name": "exit_ip_auto_active",
+      "value": "自动检测已开启"
+    },
+    {
+      "name": "agreement_notice",
+      "value": "重要提示"
+    },
+    {
+      "name": "agreement_notice_body",
+      "value": "各国家和地区对 VPN、代理和国际联网的规定可能不同。启用连接前，请核对适用于你的规定并取得必要授权。无法确认具体用途是否合法时，请暂停相关操作。请重点阅读「地区合规」「个人行为与责任归属」及「软件风险与责任限制」。"
+    },
+    {
+      "name": "agreement_regions",
+      "value": "地区合规"
+    },
+    {
+      "name": "agreement_regions_body",
+      "value": "各国家和地区对 VPN、代理、国际联网、网络接入服务和经营许可的规定可能不同，也可能调整。请结合你的实际使用地和相关网络、服务所在地，核对适用的法律法规、监管要求和许可条件。迁往其他地区、更换网络或改变使用目的时，请重新核对。一地允许的使用方式，未必适用于其他地区或场景。\n\n在中国大陆涉及国际联网、跨境通信或相关网络服务时，请查阅现行规定及主管部门要求。依法需要许可、审批或特定接入方式的，请先满足相关条件。无法确认适用规则或自身是否具备授权时，请勿启用相关功能，并向当地主管机关或有资质的法律专业人士咨询。"
+    },
+    {
+      "name": "agreement_responsibility",
+      "value": "个人行为与责任归属"
+    },
+    {
+      "name": "agreement_responsibility_body",
+      "value": "你自行决定导入何种配置、使用哪些第三方服务以及发起何种访问，并对你实际实施的行为及其后果依法承担相应责任。工具的发布、技术兼容和一般性说明本身不构成开发者对你具体行为的指示、委托、参与、授权或担保，也不因你使用软件而建立代理或共同经营关系。\n\n依法应由行为人承担的民事、行政或刑事责任，不会仅因使用本工具或确认本协议转移给开发者。责任归属应按实际行为、因果关系和适用法律确定。开发者对自身依法应承担的责任仍依法负责。"
+    }
+  ]
+}

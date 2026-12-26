@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>VelaLink</title>
+    <link rel="stylesheet" href="design.css" />
+    <link rel="stylesheet" href="harmony.css" />
+  </head>
+  <body>
+    <div class="screen">
+      <main>
+        <header id="brandHeader">
+          <b>VelaLink</b><button id="mode"><small>简洁模式 ⌄</small></button>
+        </header>
+        <section id="p0">
+          <canvas
+            aria-hidden="true"
+            id="fluid"
+            width="660"
+            height="528"
+          ></canvas>
+          <div class="center">
+            <h1 id="status" aria-live="polite">未连接</h1>
+            <small id="loc">请先导入 Clash 配置</small><br /><button
+              class="connect"
+              id="connect"
+            >
+              建立连接
+            </button>
+            <button class="check-connection" id="checkConnection" onclick="native('verify')" hidden>重新验证</button>
+          </div>
+          <div class="stats">
+            <div>
+              <small>下载速度</small>
+              <div class="num">
+                <span id="down">0.00</span> <small>MB/s</small>
+              </div>
+            </div>
+            <div style="text-align: right">
+              <small>上传速度</small>
+              <div class="num">
+                <span id="up">0.00</span> <small>MB/s</small>
+              </div>
+            </div>
+          </div>
+          <button class="quick-node" id="quickNode" onclick="openNodes()">
+            <span class="node-icon"
+              ><svg viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="9" />
+                <ellipse cx="12" cy="12" rx="4" ry="9" />
+                <path d="M3 12h18" /></svg></span
+            ><span class="quick-copy"
+              ><small>当前节点</small><strong id="quickName"></strong
+              ><small id="quickProfile"></small></span
+            ><span id="quickLatency"></span
+            ><span class="chev"
+              ><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m9 5 7 7-7 7" /></svg
+            ></span></button
+          ><button class="line" id="policy" aria-haspopup="dialog">
+            <svg viewBox="0 0 24 24">
+              <circle cx="6" cy="5" r="2" />
+              <circle cx="18" cy="6" r="2" />
+              <circle cx="6" cy="19" r="2" />
+              <path d="M6 7v10m12-9c0 6-12 3-12 9" /></svg
+            ><strong id="pol" style="font-weight: 500">智能分流</strong
+            ><span class="chev"
+              ><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m9 5 7 7-7 7" /></svg
+            ></span>
+          </button>
+          <div id="homeTraffic"></div>
+        </section>
+        <section id="p1" hidden>
+          <div class="route-head">
+            <h2>线路</h2>
+            <div class="route-actions">
+              <button aria-label="扫码" onclick="openScan()">
+                <svg class="symbol" viewBox="0 0 24 24">
+                  <path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4M3 12h18" />
+                </svg></button
+              ><button aria-label="导入配置" onclick="openImport()">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 5v14M5 12h14" />
+                </svg></button
+              ><button
+                aria-label="管理配置"
+                onclick="toggleMenu()"
+                aria-expanded="false"
+                id="menuButton"
+              >
+                <svg class="symbol" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="5" cy="12" r="1.4" />
+                  <circle cx="12" cy="12" r="1.4" />
+                  <circle cx="19" cy="12" r="1.4" />
+                </svg>
+              </button>
+              <div id="profileMenu" hidden></div>
+            </div>
+          </div>
+          <div id="profilesInline"></div>
+          <div id="nodes" hidden></div>
+        </section>
+        <section id="p2" hidden>
+          <h2 id="sceneTitle">连接</h2>
+          <div id="scenes"></div>
+        </section>
+        <section id="p3" hidden>
+          <h2>设置</h2>
+          <div id="settings"></div>
+        </section>
+        <section id="subPage" hidden>
+          <div class="detail-top">
+            <button
+              onclick="backPage()"
+              aria-label="返回"
+              class="symbol-button"
+            >
+              <svg class="symbol" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m15 5-7 7 7 7" />
+              </svg></button
+            ><strong id="subTitle"></strong
+            ><button
+              id="importScan"
+              class="symbol-button"
+              aria-label="扫码"
+              onclick="openScan()"
+              hidden
+            >
+              <svg class="symbol" viewBox="0 0 24 24">
+                <path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4M3 12h18" />
+              </svg>
+            </button>
+          </div>
+          <div id="subContent"></div>
+        </section>
+      </main>
+      <nav id="nav"></nav>
+      <dialog id="sheet" aria-labelledby="sheetTitle">
+        <div class="handle"></div>
+        <button
+          class="sheet-x symbol-button"
+          aria-label="关闭"
+          onclick="$('sheet').close()"
+        >
+          <svg class="symbol" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m6 6 12 12M18 6 6 18" />
+          </svg>
+        </button>
+        <h2 class="sheet-title" id="sheetTitle">代理模式</h2>
+        <div id="choices"></div>
+        <button class="sheet-close" id="closeSheet">取消</button>
+      </dialog>
+    </div>
+    <script src="artwork.js"></script>
+    <script src="mobile.js"></script>
+  </body>
+</html>
