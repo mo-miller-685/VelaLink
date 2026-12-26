@@ -19,10 +19,13 @@ HarmonyOS 6.1+ ARM64 用户可前往 [GitHub Releases](https://github.com/mo-mil
 
 ## HarmonyOS 界面预览
 
-下图为主题设置与关于页的界面示意。
+以下是 VelaLink 0.25.0 在 HarmonyOS 真机上的首页、外观与语言、关于页。截图已遮盖节点信息及系统状态栏，并加上设备边框。
 
-<img src="docs/images/harmonyos-theme-preview.png" alt="VelaLink 宽屏主题设置界面示意，展示配色、字体大小和粗细设置" width="660">
-<img src="docs/images/harmonyos-about-preview.png" alt="VelaLink 手机关于页界面示意，展示版本、检查更新和许可入口" width="270">
+<p>
+  <img src="docs/images/harmonyos-home-device.png" alt="HarmonyOS 真机首页，展示连接状态、速率和分流模式" width="246">
+  <img src="docs/images/harmonyos-theme-device.png" alt="HarmonyOS 真机外观与语言页面，展示配色、字体、字号和字重设置" width="246">
+  <img src="docs/images/harmonyos-about-device.png" alt="HarmonyOS 真机关于页，展示检查更新、版本和许可入口" width="246">
+</p>
 
 ## 从源码构建
 
