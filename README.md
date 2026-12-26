@@ -13,6 +13,17 @@ VelaLink is a network configuration, traffic routing, and connection diagnostics
 
 功能覆盖以具体设备、系统版本和配置为准。VelaLink 提供客户端工具，节点、订阅和网络接入服务由用户自行选择。启用连接前，请确认你的使用方式符合当地法律法规及网络管理规则。
 
+## 下载与安装
+
+HarmonyOS 6.1+ ARM64 用户可前往 [GitHub Releases](https://github.com/mo-miller-685/VelaLink/releases) 下载开发者预览版。发布附件提供未签名的 `.hap` 和 SHA-256 校验文件。请按 [HarmonyOS 侧载指南](docs/harmonyos-install.md) 校验文件，再使用自己的调试签名安装。指南包含小白调试助手和 DevEco Studio 两种方式。
+
+## HarmonyOS 界面预览
+
+下图为主题设置与关于页的界面示意。
+
+<img src="docs/images/harmonyos-theme-preview.png" alt="VelaLink 宽屏主题设置界面示意，展示配色、字体大小和粗细设置" width="660">
+<img src="docs/images/harmonyos-about-preview.png" alt="VelaLink 手机关于页界面示意，展示版本、检查更新和许可入口" width="270">
+
 ## 从源码构建
 
 ### HarmonyOS
